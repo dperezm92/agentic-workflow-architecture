@@ -79,6 +79,10 @@ A service request arrives through a business channel. An agent classifies its in
 - [Microsoft Agent Framework — workflow concepts](https://learn.microsoft.com/en-us/agent-framework/concepts/workflows/)
 - [n8n — documentation](https://docs.n8n.io/)
 
+## Related portfolio studies
+
+[Browse the engineering knowledge base and related architecture studies](https://github.com/dperezm92/agentic-engineering-knowledge-base).
+
 ---
 
 *Software Engineering · Applied AI · Workflow Orchestration · Intelligent Automation*
